@@ -6,10 +6,10 @@ Switch between Online and Offline mode whenever you like. R&R-rar is built on Ho
 
 ## Download
 
-The latest build is on the [GitHub release](https://github.com/Russell117/rr-rar/releases/latest):
+The latest build is on the [GitHub release](../../releases/latest):
 
-- [rr-rar.deb](https://github.com/Russell117/rr-rar/releases/latest/download/rr-rar.deb) — Ubuntu and Debian
-- [rr-rar.AppImage](https://github.com/Russell117/rr-rar/releases/latest/download/rr-rar.AppImage) — portable Linux build
+- [rr-rar.deb](../../releases/latest/download/rr-rar.deb) — Ubuntu and Debian
+- [rr-rar.AppImage](../../releases/latest/download/rr-rar.AppImage) — portable Linux build
 
 ### Ubuntu / Debian
 
@@ -31,6 +31,15 @@ bf168cad4c90b2a093d9ba3ff617ace881ada66593167dc72c00db91499f6c88  rr-rar.AppImag
 ```
 
 The same lines are in [`SHA256SUMS`](SHA256SUMS). After you download a file, check it with `sha256sum -c SHA256SUMS`.
+
+## Test build: 0.2.2 (Linux) and 1.5 (Android)
+
+A test build with the new look (7 themes), upgraded Skyline Ascent and Hive Siege, the new Hearthblock and HoloChess is on the [0.2.2 pre-release](../../releases/tag/v0.2.2). It hasn't been tested on real devices yet, so the stable download above is still 0.2.1.
+
+- `rr-rar_0.2.2_amd64.deb`: Ubuntu and Debian. Updates an installed 0.2.1 and keeps your books and Holochain data.
+- `rr-rar-1.5.apk`: Android 7 or newer. Updates the earlier Android app in place.
+
+Checksums are in the release notes and in the `SHA256SUMS` file attached to the release.
 
 ## Support
 
